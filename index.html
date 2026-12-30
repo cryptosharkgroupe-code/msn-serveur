@@ -979,7 +979,7 @@ $("serverUrl").value = store.get("msn_server_url","");
 if(!$("serverUrl").value && /^https?:$/.test(location.protocol))
   $("serverUrl").value = location.origin;  // page servie par le serveur lui-même : adresse évidente
 if(!$("serverUrl").value)
-  $("serverUrl").value = "https://incorporate-hear-paid-oakland.trycloudflare.com";  // appli installée (téléphone) : l'adresse de la base est pré-remplie, le champ reste modifiable
+  $("serverUrl").value = "https://msn-relais.onrender.com";  // appli installée (téléphone) : l'adresse de la base est pré-remplie, le champ reste modifiable
 $("serverUrl").addEventListener("change", e => store.set("msn_server_url", e.target.value.trim()));
 
 /* ---------- Vérification serveur (réutilise la boîte de code v1) ---------- */
